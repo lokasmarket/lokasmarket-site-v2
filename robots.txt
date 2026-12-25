@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lokasmarket.pages.dev/sitemap.xml
