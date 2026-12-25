@@ -140,7 +140,10 @@ nav{position:sticky;top:0;z-index:50;background:rgba(7,38,63,.96);backdrop-filte
 .contact-line a{display:inline-flex;gap:8px;align-items:center;padding:8px 4px;direction:ltr}
 .contact-line a:hover{color:var(--yellow)}
 footer{background:var(--navy);color:#93b4c9;padding:34px 0 calc(34px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center;font-size:.93rem}
-footer b{color:#fff;font-family:'Cairo'}
+.footer-lockup{display:block;width:min(470px,92vw);height:auto;margin:0 auto 18px;filter:drop-shadow(0 16px 32px rgba(0,0,0,.42))}
+.footer-rule{width:min(470px,92vw);height:1px;margin:0 auto 18px;border:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent)}
+.footer-legal{margin:0}
+@media(max-width:560px){footer{padding-bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}}
 .wa-float{position:fixed;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline-start:18px;z-index:60;background:var(--wa);color:#06351a;font-family:'Cairo';font-weight:900;border-radius:99px;padding:13px 22px;display:flex;gap:9px;align-items:center;box-shadow:0 14px 34px rgba(0,0,0,.32);min-height:52px}
 .wa-float:hover{transform:translateY(-2px)}
 @media(max-width:560px){.wa-float span{display:none}.wa-float{padding:14px;border-radius:50%}}
@@ -396,8 +399,9 @@ footer b{color:#fff;font-family:'Cairo'}
 
 <footer>
   <div class="wrap">
-    <b>لوكاس ماركت برو — LOKA'S MarketPro</b><br>
-    جميع الحقوق محفوظة لشركة حجاج للبرمجيات (Haggag) · الإصدار 0.58.3
+    <img class="footer-lockup" src="assets/lokas-marketpro-lockup.webp" width="1014" height="341" alt="لوكاس ماركت برو — LOKA'S MarketPro، شعار الشركة: جميع الحقوق محفوظة لشركة حجاج للبرمجيات، واتساب +201016053874" loading="lazy" decoding="async">
+    <hr class="footer-rule">
+    <p class="footer-legal">جميع الحقوق محفوظة لشركة حجاج للبرمجيات (Haggag) · الإصدار 0.58.3</p>
   </div>
 </footer>
 
