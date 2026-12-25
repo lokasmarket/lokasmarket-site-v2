@@ -150,6 +150,16 @@ footer b{color:#fff;font-family:'Cairo'}
 .lb img{max-height:86vh;border-radius:12px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
 .lb button{position:absolute;top:18px;inset-inline-end:18px;width:50px;height:50px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:1.3rem;cursor:pointer}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+    /* consistent RTL text alignment */
+    body{text-align:start}
+    .sec-head{text-align:center}
+    .sec-head h2,.sec-head p{margin-inline:auto;text-wrap:balance}
+    .sec-head p{text-wrap:pretty}
+    .feat-card,.step,.how-card,.faq-item,.panel{text-align:start}
+    .feat-card p,.step p,.how-card p,.faq-a{text-wrap:pretty;line-height:1.9}
+    @media(min-width:861px){.faq-a,.panel li{text-align:justify}}
+    @media(max-width:920px){.hero{text-align:center}.hero .points,.hero .cta-row{justify-content:center}}
 </style>
 </head>
 <body>
@@ -201,17 +211,6 @@ footer b{color:#fff;font-family:'Cairo'}
   </div></div>
 </header>
 
-<section id="features">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="tag">أقسام البرنامج</span>
-      <h2>كل شغل المحل، من فتح الوردية لقفلها</h2>
-      <p>تسعة أقسام مترابطة: اللي بيتباع في الكاشير بينقص من المخزون، وبيظهر في التقارير، وبيتحسب في حساب العميل — من غير ما تكتب الرقم مرتين. دوس على أي قسم عشان تشوف شاشته الحقيقية.</p>
-    </div>
-    <div class="feat-grid" id="featGrid"></div>
-  </div>
-</section>
-
 <section class="gallery-sec" id="screens">
   <div class="wrap">
     <div class="sec-head">
@@ -234,6 +233,18 @@ footer b{color:#fff;font-family:'Cairo'}
     <p class="note-line">دوس على الصورة عشان تكبّرها وتشوف التفاصيل.</p>
   </div>
 </section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">أقسام البرنامج</span>
+      <h2>كل شغل المحل، من فتح الوردية لقفلها</h2>
+      <p>تسعة أقسام مترابطة: اللي بيتباع في الكاشير بينقص من المخزون، وبيظهر في التقارير، وبيتحسب في حساب العميل — من غير ما تكتب الرقم مرتين. دوس على أي قسم عشان تشوف شاشته الحقيقية.</p>
+    </div>
+    <div class="feat-grid" id="featGrid"></div>
+  </div>
+</section>
+
 
 <section id="video">
   <div class="wrap">
