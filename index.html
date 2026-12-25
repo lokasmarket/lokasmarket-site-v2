@@ -45,7 +45,7 @@ nav{position:sticky;top:0;z-index:50;background:rgba(7,38,63,.96);backdrop-filte
 .btn-yellow{background:var(--yellow);color:#4a3500;box-shadow:0 8px 22px rgba(255,198,26,.35)}
 .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.45)}
 .btn-nav{padding:10px 20px;min-height:44px}
-@media(max-width:860px){.nav-links a:not(.btn){display:none}.btn-nav{white-space:nowrap;padding:10px 14px;font-size:.92rem}.logo small{display:none}}
+@media(max-width:860px){.nav-links:not(.open) a:not(.btn){display:none}.nav-links.open a:not(.btn){display:block}.btn-nav{white-space:nowrap;padding:10px 14px;font-size:.92rem}.logo small{display:none}}
 .hero{background:radial-gradient(900px 480px at 85% -10%,#14507e 0%,transparent 60%),linear-gradient(160deg,var(--navy) 0%,#0a3355 70%,#0c4a63 100%);color:#fff;padding:64px 0 0;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center}
 .hero .badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,198,26,.15);color:var(--yellow);border:1px solid rgba(255,198,26,.4);padding:5px 16px;border-radius:99px;font-weight:800;font-size:.88rem;margin-bottom:18px}
@@ -180,7 +180,8 @@ footer b{color:#fff;font-family:'Cairo'}
     .menu-btn{display:none;background:transparent;border:1.5px solid rgba(255,255,255,.4);color:#fff;border-radius:10px;width:46px;height:46px;font-size:24px;cursor:pointer;place-items:center}
     @media(max-width:920px){
       .menu-btn{display:grid}
-      .nav-links{display:none;position:absolute;top:100%;inset-inline:0;background:#062036;flex-direction:column;align-items:stretch;padding:14px 20px 20px;gap:6px;box-shadow:0 24px 40px rgba(0,0,0,.35)}
+      .nav-links{display:none;position:absolute
+;top:100%;inset-inline:0;background:#062036;flex-direction:column;align-items:stretch;padding:14px 20px 20px;gap:6px;box-shadow:0 24px 40px rgba(0,0,0,.35)}
       .nav-links.open{display:flex}
       .nav-links a{padding:12px 6px;font-size:1.05rem}
       nav{position:sticky}
@@ -364,11 +365,12 @@ footer b{color:#fff;font-family:'Cairo'}
       <h2>اللي بيسأل عنه كل صاحب محل</h2>
     </div>
     <div class="faq">
-      <details><summary>البرنامج بيشتغل من غير إنترنت؟<span class="pm">+</span></summary><p class="ans">أيوه، البرنامج بيشتغل محليًا على جهاز المحل، فالبيع والطباعة والتقارير شغالة حتى لو النت قطع. الإنترنت بيحتاجه بس وقت طلب مفتاح التفعيل أو التواصل مع الدعم.</p></details>
+      <details open><summary>البرنامج بيشتغل من غير إنترنت؟<span class="pm">+</span></summary><p class="ans">أيوه، البرنامج بيشتغل محليًا على جهاز المحل، فالبيع والطباعة والتقارير شغالة حتى لو النت قطع. الإنترنت بيحتاجه بس وقت طلب مفتاح التفعيل أو التواصل مع الدعم.</p></details>
       <details><summary>الترخيص دائم ولا اشتراك شهري؟<span class="pm">+</span></summary><p class="ans">الترخيص دائم بمفتاح تفعيل، من غير اشتراك شهري. كلّمنا على واتساب عشان تعرف السعر الحالي وطريقة الدفع والتفعيل خطوة بخطوة.</p></details>
       <details><summary>بيشتغل مع قارئ الباركود وطابعة الفواتير؟<span class="pm">+</span></summary><p class="ans">أيوه، الكاشير مصمم للبيع بقارئ الباركود أو البحث بالاسم، والطباعة الافتراضية على ورق كاشير حراري 80 مم مع خيار الطباعة على A4، والفاتورة بيظهر عليها اسم وشعار محلك.</p></details>
       <details><summary>عندي أصناف كتير، هدخلها كلها يدوي؟<span class="pm">+</span></summary><p class="ans">لا، تقدر تستورد منتجاتك من ملف CSV مرة واحدة، وبعدها تضيف أو تعدّل أي صنف من قسم «المنتجات والمخزون» مع صورة وسعر تكلفة وسعر بيع وحد تنبيه للمخزون.</p></details>
-      <details><summary>إزاي بحمي بياناتي لو الجهاز حصل له حاجة؟<span class="pm">+</span></summary><p class="ans">من قسم «التقارير والنسخ الاحتياطي» بتعمل نسخة احتياطية بتحمل بياناتك وصور المنتجات وشعار واسم المحل ببصمة تحقق، وتقدر تستعيدها على جهاز تاني. النصيحة الدائمة: احفظ النسخة برّه الجهاز نفسه.</p></details>
+      <details><summary>إزاي بحمي بياناتي لو الجهاز حصل له حاجة؟<span class="pm">+</span></summary><p class="ans">من قسم «التقارير والنسخ الا
+حتياطي» بتعمل نسخة احتياطية بتحمل بياناتك وصور المنتجات وشعار واسم المحل ببصمة تحقق، وتقدر تستعيدها على جهاز تاني. النصيحة الدائمة: احفظ النسخة برّه الجهاز نفسه.</p></details>
       <details><summary>الكاشير هيشوف أسعار التكلفة والمكسب؟<span class="pm">+</span></summary><p class="ans">لا، فيه مستخدمون وصلاحيات: حساب المدير بيشوف كل حاجة، وحساب الكاشير بيقتصر على شغله اليومي. وكل وردية مربوطة باسم الكاشير وعهدتها عشان الحساب يبقى واضح.</p></details>
       <details><summary>فيه دليل استخدام وشرح؟<span class="pm">+</span></summary><p class="ans">أيوه، دليل استخدام كامل من 19 صفحة و14 قسم بالصور الحقيقية من البرنامج، وفيديو شرح عملي مدته 7 دقائق و44 ثانية موجود في الصفحة دي. تقدر تحمّل الدليل PDF من الزر اللي تحت.</p></details>
     </div>
@@ -476,14 +478,14 @@ var current = 0;
 SLIDES.forEach(function(s, i){
   var t = document.createElement('button');
   t.className = 'tab'; t.type = 'button'; t.textContent = s.title; t.setAttribute('role','tab');
-  t.addEventListener('click', function(){ show(i); });
+  t.addEventListener('click', function(){ show(i); preload(i+1); preload(i-1); });
   tabsEl.appendChild(t);
   var d = document.createElement('button');
   d.type = 'button'; d.setAttribute('aria-label', 'شاشة ' + s.title);
-  d.addEventListener('click', function(){ show(i); });
+  d.addEventListener('click', function(){ show(i); preload(i+1); preload(i-1); });
   dotsEl.appendChild(d);
-  var pre = new Image(); pre.src = s.img;
 });
+function preload(i){var s=SLIDES[(i+SLIDES.length)%SLIDES.length];if(s&&!s._pre){s._pre=1;var im=new Image();im.src=s.img;}}
 function show(i){
   current = (i + SLIDES.length) % SLIDES.length;
   var s = SLIDES[current];
@@ -495,12 +497,12 @@ function show(i){
   Array.prototype.forEach.call(tabsEl.children, function(t, j){ t.classList.toggle('active', j === current); });
   Array.prototype.forEach.call(dotsEl.children, function(d, j){ d.classList.toggle('active', j === current); });
 }
-document.getElementById('prevBtn').addEventListener('click', function(){ show(current - 1); });
-document.getElementById('galPrev').addEventListener('click', function(e){ e.stopPropagation(); show(current - 1); });
-document.getElementById('galNext').addEventListener('click', function(e){ e.stopPropagation(); show(current + 1); });
+document.getElementById('prevBtn').addEventListener('click', function(){ show(current - 1); preload(current+1); });
+document.getElementById('galPrev').addEventListener('click', function(e){ e.stopPropagation(); show(current - 1); preload(current+1); });
+document.getElementById('galNext').addEventListener('click', function(e){ e.stopPropagation(); show(current + 1); preload(current+1); });
 var _tx=null; imgEl.addEventListener('touchstart',function(e){_tx=e.changedTouches[0].clientX;},{passive:true});
 imgEl.addEventListener('touchend',function(e){ if(_tx===null)return; var dx=e.changedTouches[0].clientX-_tx; _tx=null; if(Math.abs(dx)>40){ show(current + (dx<0?1:-1)); } },{passive:true});
-document.getElementById('nextBtn').addEventListener('click', function(){ show(current + 1); });
+document.getElementById('nextBtn').addEventListener('click', function(){ show(current + 1); preload(current+1); });
 show(0);
 var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
 imgEl.style.cursor = 'zoom-in';
@@ -517,3 +519,4 @@ n.addEventListener('click',function(e){if(e.target.closest('a')){n.classList.rem
 </script>
 </body>
 </html>
+
